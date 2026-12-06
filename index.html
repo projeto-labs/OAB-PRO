@@ -180,6 +180,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
     <button class="nav-btn" onclick="showPage('questoes')">Questões</button>
     <button class="nav-btn" onclick="showPage('comparativo')">Comparativo</button>
     <button class="nav-btn" onclick="showPage('disciplinas')">Disciplinas</button>
+    <button class="nav-btn" onclick="showPage('exame-oab')">🏛️ Exame OAB</button>
     <button class="nav-btn" onclick="showPage('nova-edicao')">+ Nova edição</button>
   </nav>
 </header>
@@ -296,65 +297,404 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
 </div>
 
 <!-- ==================== NOVA EDIÇÃO ==================== -->
+
+<!-- ==================== EXAME OAB ==================== -->
+<div class="view" id="page-exame-oab">
+  <div class="section-title">🏛️ Exame OAB — Resultados Oficiais</div>
+  <p class="section-sub">Dados oficiais do Exame de Ordem Unificado · Seção DF · Cruzamento nominal com participantes do OAB PRO</p>
+
+  <!-- SEÇÃO 1: Correlação Simulado → Exame OAB -->
+  <div class="chart-card full" style="margin-bottom:16px;">
+    <div class="chart-title">📈 Correlação Simulado → Exame OAB</div>
+    <div class="chart-sub">Dos participantes que tiraram ≥50% no simulado, quantos foram aprovados no exame real?</div>
+    <div style="font-size:10.5px;background:#fef3c7;border-left:3px solid #f59e0b;border-radius:0 6px 6px 0;padding:8px 12px;color:#78350f;line-height:1.6;margin-bottom:16px;">
+      ⚠️ Dados obtidos por cruzamento nominal com editais — não são estatísticas oficiais da OAB por instituição. Os aprovados no simulado não necessariamente fizeram o exame OAB correspondente.
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+      <!-- Exame 46 -->
+      <div style="border-radius:10px;padding:16px;border:2px solid #ca8a04;background:#fffbeb;">
+        <div style="font-size:11px;font-weight:800;color:#854d0e;margin-bottom:10px;">
+          <span style="background:#fef9c3;color:#854d0e;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:700;">Exame 46 — 03/05/2026</span>
+          &nbsp; após 1ª Edição (28/03) · 208 presentes
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:12px;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">Total simulado</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:100%;height:100%;background:#94a3b8;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">208 alunos</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#64748b;">100%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">Aprov. sim. ≥50%</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:30.3%;height:100%;background:#3b82f6;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">63</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#2563eb;">30,3%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">No edital 1ª fase</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:27.9%;height:100%;background:#f59e0b;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">58</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#d97706;">27,9%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">Aprov. OAB (ambas)</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:18.3%;height:100%;background:#16a34a;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">38</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#15803d;">18,3%</div>
+          </div>
+        </div>
+        <div style="font-size:11px;font-weight:700;color:#374151;margin:10px 0 7px;border-top:1px solid #e2e8f0;padding-top:9px;">Por desempenho no simulado</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <div style="border-radius:8px;padding:10px;border:1px solid #bbf7d0;background:#f0fdf4;">
+            <div style="font-size:10px;font-weight:700;color:#15803d;margin-bottom:6px;">✅ Aprovados sim. — 63</div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na OAB (ambas)</span><span style="font-weight:700;color:#15803d;">13/63</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:20.6%;height:100%;background:#16a34a;border-radius:3px;"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na 1ª fase</span><span style="font-weight:700;color:#2563eb;">18/63</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:28.6%;height:100%;background:#3b82f6;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;color:#15803d;margin-top:3px;">20,6% aprovação plena</div>
+          </div>
+          <div style="border-radius:8px;padding:10px;border:1px solid #fecaca;background:#fff5f5;">
+            <div style="font-size:10px;font-weight:700;color:#dc2626;margin-bottom:6px;">❌ Reprovados sim. — 145</div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na OAB (ambas)</span><span style="font-weight:700;color:#15803d;">25/145</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:17.2%;height:100%;background:#16a34a;border-radius:3px;"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na 1ª fase</span><span style="font-weight:700;color:#2563eb;">40/145</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:27.6%;height:100%;background:#3b82f6;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;color:#dc2626;margin-top:3px;">17,2% aprovação plena</div>
+          </div>
+        </div>
+      </div>
+      <!-- Exame 47 -->
+      <div style="border-radius:10px;padding:16px;border:2px solid #9d174d;background:#fdf2f8;">
+        <div style="font-size:11px;font-weight:800;color:#9d174d;margin-bottom:10px;">
+          <span style="background:#fce7f3;color:#9d174d;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:700;">Exame 47 — 06/09/2026</span>
+          &nbsp; após 3ª Edição (22/08) · 261 presentes
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:12px;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">Total simulado</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:100%;height:100%;background:#94a3b8;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">261 alunos</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#64748b;">100%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">Aprov. sim. ≥50%</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:41.4%;height:100%;background:#3b82f6;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">108</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#2563eb;">41,4%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">No edital 1ª fase</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:30.3%;height:100%;background:#f59e0b;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">79</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#d97706;">30,3%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;font-weight:600;width:125px;text-align:right;">Aprov. OAB (ambas)</div>
+            <div style="flex:1;background:#f1f5f9;border-radius:4px;height:24px;overflow:hidden;"><div style="width:21.5%;height:100%;background:#16a34a;border-radius:4px;display:flex;align-items:center;padding-left:8px;"><span style="font-size:11px;font-weight:700;color:#fff;">56</span></div></div>
+            <div style="font-size:11px;font-weight:800;width:40px;text-align:right;color:#15803d;">21,5%</div>
+          </div>
+        </div>
+        <div style="font-size:11px;font-weight:700;color:#374151;margin:10px 0 7px;border-top:1px solid #e2e8f0;padding-top:9px;">Por desempenho no simulado</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <div style="border-radius:8px;padding:10px;border:1px solid #bbf7d0;background:#f0fdf4;">
+            <div style="font-size:10px;font-weight:700;color:#15803d;margin-bottom:6px;">✅ Aprovados sim. — 108</div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na OAB (ambas)</span><span style="font-weight:700;color:#15803d;">36/108</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:33.3%;height:100%;background:#16a34a;border-radius:3px;"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na 1ª fase</span><span style="font-weight:700;color:#2563eb;">43/108</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:39.8%;height:100%;background:#3b82f6;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;color:#15803d;margin-top:3px;">33,3% aprovação plena</div>
+          </div>
+          <div style="border-radius:8px;padding:10px;border:1px solid #fecaca;background:#fff5f5;">
+            <div style="font-size:10px;font-weight:700;color:#dc2626;margin-bottom:6px;">❌ Reprovados sim. — 153</div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na OAB (ambas)</span><span style="font-weight:700;color:#15803d;">20/153</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:13.1%;height:100%;background:#16a34a;border-radius:3px;"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;"><span style="color:#6b6b67;">Passou na 1ª fase</span><span style="font-weight:700;color:#2563eb;">36/153</span></div>
+            <div style="background:#e2e8f0;border-radius:3px;height:5px;margin-bottom:4px;overflow:hidden;"><div style="width:23.5%;height:100%;background:#3b82f6;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;color:#dc2626;margin-top:3px;">13,1% aprovação plena</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="font-size:10.5px;background:#f0f9ff;border-left:3px solid #0ea5e9;border-radius:0 6px 6px 0;padding:7px 12px;color:#0c4a6e;line-height:1.5;margin-top:14px;">
+      📊 <strong>Como ler:</strong> No Exame 47, quem atingiu ≥50% no simulado teve <strong>33,3%</strong> de aprovação plena na OAB, contra <strong>13,1%</strong> de quem ficou abaixo — 2,5× mais, indicando correlação positiva entre desempenho no simulado e no exame real.
+      <br><span style="font-size:10px;opacity:.8">* Exame 47: busca nominal nos editais — sujeito a imprecisões. Exame 46: cruzamento com 208 presentes no 1º simulado; nem todos participaram do exame real.</span>
+    </div>
+  </div>
+
+  <!-- SEÇÃO 2: Visão Geral por Exame -->
+  <div class="chart-card full" style="margin-bottom:16px;">
+    <div class="chart-title">🏆 Exame da Ordem — Visão Geral por Exame</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px;">
+      <!-- Exame 46 -->
+      <div style="border-radius:10px;border:2px solid #ca8a04;background:#fffbeb;padding:18px;">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;color:#92400e;">Exame 46 OAB — 03/05/2026</div>
+        <div style="font-size:12px;color:#6b6b67;margin-bottom:14px;margin-top:2px;">aplicado após 1ª Edição do simulado (28/03)</div>
+        <div style="display:flex;gap:10px;margin-bottom:10px;">
+          <div style="flex:1;background:rgba(255,255,255,.65);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;">Inscritos UniCEUB</div>
+            <div style="font-size:24px;font-weight:700;letter-spacing:-1px;line-height:1;color:#92400e;">526</div>
+          </div>
+          <div style="flex:1;background:rgba(255,255,255,.65);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;">Total Presentes</div>
+            <div style="font-size:24px;font-weight:700;letter-spacing:-1px;line-height:1;color:#92400e;">502</div>
+          </div>
+          <div style="flex:1;background:rgba(255,255,255,.65);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;">Total Aprovados</div>
+            <div style="font-size:24px;font-weight:700;letter-spacing:-1px;line-height:1;color:#15803d;">163</div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">% Geral de Aprovação</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:32.47%;height:100%;background:#ca8a04;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">32,47%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">Asa Norte: 122 ÷ 389</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:31.36%;height:100%;background:#f59e0b;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">31,36%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">Taguatinga: 41 ÷ 113</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:36.28%;height:100%;background:#f59e0b;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">36,28%</div>
+          </div>
+        </div>
+        <div style="font-size:10px;color:#6b6b67;margin-top:8px;border-top:1px solid rgba(0,0,0,.07);padding-top:7px;">🏛️ Fonte: OAB — dados estatísticos oficiais por instituição</div>
+      </div>
+      <!-- Exame 47 -->
+      <div style="border-radius:10px;border:2px solid #9d174d;background:#fdf2f8;padding:18px;">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;color:#9d174d;">Exame 47 OAB — 06/09/2026</div>
+        <div style="font-size:12px;color:#6b6b67;margin-bottom:14px;margin-top:2px;">aplicado após 3ª Edição do simulado (22/08)</div>
+        <div style="display:flex;gap:10px;margin-bottom:10px;">
+          <div style="flex:1;background:rgba(255,255,255,.65);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;">Pres. no Simulado</div>
+            <div style="font-size:24px;font-weight:700;letter-spacing:-1px;line-height:1;color:#9d174d;">261</div>
+          </div>
+          <div style="flex:1;background:rgba(255,255,255,.65);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;">Encontrados Editais</div>
+            <div style="font-size:24px;font-weight:700;letter-spacing:-1px;line-height:1;color:#9d174d;">79</div>
+          </div>
+          <div style="flex:1;background:rgba(255,255,255,.65);border-radius:8px;padding:10px 12px;">
+            <div style="font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;">Aprov. Ambas Fases</div>
+            <div style="font-size:24px;font-weight:700;letter-spacing:-1px;line-height:1;color:#15803d;">56</div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">Encontrados nos editais</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:30.3%;height:100%;background:#9d174d;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">30,3%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">Aprovados ambas fases</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:70.9%;height:100%;background:#15803d;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">70,9%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">Asa Norte: 46/176</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:26.1%;height:100%;background:#a855f7;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">26,1%</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="font-size:10px;color:#6b6b67;width:120px;">Taguatinga: 33/85</div>
+            <div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:38.8%;height:100%;background:#ec4899;border-radius:3px;"></div></div>
+            <div style="font-size:10px;font-weight:700;width:42px;text-align:right;color:#2563eb;">38,8%</div>
+          </div>
+        </div>
+        <div style="font-size:10px;color:#6b6b67;margin-top:8px;border-top:1px solid rgba(0,0,0,.07);padding-top:7px;">⚠️ Dados por cruzamento de editais — estatísticas oficiais da OAB por instituição ainda não disponíveis</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEÇÃO 3: Exame 46 — tabela detalhada -->
+  <div class="chart-card full" style="margin-bottom:16px;">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #fde68a;">
+      <span style="font-size:11px;font-weight:800;padding:3px 10px;border-radius:20px;background:#fef9c3;color:#854d0e;">Exame 46 OAB — 03/05/2026</span>
+      <span style="font-size:11px;color:#6b6b67;">Aplicado após a 1ª Edição do simulado (28/03) · 526 inscritos UniCEUB</span>
+    </div>
+    <div style="font-size:10.5px;background:#f0fdf4;border-left:3px solid #22c55e;border-radius:0 6px 6px 0;padding:7px 12px;color:#14532d;margin-bottom:14px;">
+      🏛️ Resultados por Campus · Fonte: OAB (dados oficiais)
+    </div>
+    <div style="border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08);">
+      <table style="width:100%;border-collapse:collapse;">
+        <thead style="background:#f8f7f4;">
+          <tr>
+            <th style="padding:9px 12px;text-align:left;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Campus</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Inscritos</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Pres. 1ª Fase</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Aprov. 1ª</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">% 1ª Fase</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Reaprov. Insc.</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Aprov. Reaprov.</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Total Presentes</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Total Aprovados</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">% Geral</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#dbeafe;color:#1d4ed8;">Asa Norte</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">411</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">283</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">68</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">24,03%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">106</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">54</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">389</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">122</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">31,36%</span></td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#fce7f3;color:#9d174d;">Taguatinga</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">115</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">79</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">25</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">31,65%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">34</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">16</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">113</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">41</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">36,28%</span></td>
+          </tr>
+          <tr style="font-weight:700;background:#f8f7f4;">
+            <td style="padding:10px 12px;font-size:12px;"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#f1f5f9;color:#334155;">Total UniCEUB</span></td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">526</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">362</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">93</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;"><span style="color:#2563eb;font-weight:700;">25,69%</span></td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">140</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">70</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">502</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">163</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;"><span style="color:#2563eb;font-weight:700;">32,47%</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="font-size:10px;color:#6b6b67;margin-top:8px;padding:6px 10px;background:#fef9c3;border-radius:6px;">
+      📌 % Geral = Total Aprovados ÷ Total de Presentes (1ª fase presentes + reaproveitamento presentes), conforme metodologia oficial da OAB.
+      Exemplo: Taguatinga = 41 ÷ 113 = 36,28% · Asa Norte = 122 ÷ 389 = 31,36%
+    </div>
+  </div>
+
+  <!-- SEÇÃO 4: Exame 47 — por campus -->
+  <div class="chart-card full" style="margin-bottom:16px;">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid #fbcfe8;">
+      <span style="font-size:11px;font-weight:800;padding:3px 10px;border-radius:20px;background:#fce7f3;color:#9d174d;">Exame 47 OAB — 06/09/2026</span>
+      <span style="font-size:11px;color:#6b6b67;">Aplicado após a 3ª Edição do simulado (22/08)</span>
+    </div>
+    <div style="font-size:10.5px;background:#fef3c7;border-left:3px solid #f59e0b;border-radius:0 6px 6px 0;padding:7px 12px;color:#78350f;margin-bottom:14px;">
+      ⚠️ <strong>Aviso Importante:</strong> Os dados estatísticos do Exame 47 por instituição ainda <strong>não foram disponibilizados pela OAB</strong>. Os números abaixo foram obtidos por cruzamento nominal dos nomes dos participantes do 3º Simulado (22/08) com os editais de aprovados publicados pela OAB — não representam estatísticas oficiais da OAB por instituição. <strong>Nenhum dado individual é exibido</strong> — apenas totais agregados.
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:14px;">
+      <div style="border-radius:10px;padding:16px;border:1px solid #bfdbfe;background:#eff6ff;">
+        <div style="font-size:12px;font-weight:700;color:#1d4ed8;margin-bottom:12px;">🏫 Asa Norte</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px;">
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#1d4ed8;">176</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Pres. Simulado</div></div>
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#1d4ed8;">46</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Encontrados</div></div>
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#15803d;">32</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Aprov. Ambas</div></div>
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#d97706;">14</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Só 1ª Fase</div></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="display:flex;align-items:center;gap:7px;"><div style="font-size:10px;color:#6b6b67;width:155px;">Encontrados (de 176)</div><div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:26.1%;height:100%;background:#3b82f6;border-radius:3px;"></div></div><div style="font-size:10px;font-weight:700;width:38px;text-align:right;color:#2563eb;">26,1%</div></div>
+          <div style="display:flex;align-items:center;gap:7px;"><div style="font-size:10px;color:#6b6b67;width:155px;">Aprovados ambas (de 176)</div><div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:18.2%;height:100%;background:#16a34a;border-radius:3px;"></div></div><div style="font-size:10px;font-weight:700;width:38px;text-align:right;color:#2563eb;">18,2%</div></div>
+        </div>
+      </div>
+      <div style="border-radius:10px;padding:16px;border:1px solid #fbcfe8;background:#fdf2f8;">
+        <div style="font-size:12px;font-weight:700;color:#9d174d;margin-bottom:12px;">🏫 Taguatinga</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px;">
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#9d174d;">85</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Pres. Simulado</div></div>
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#9d174d;">33</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Encontrados</div></div>
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#15803d;">24</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Aprov. Ambas</div></div>
+          <div style="text-align:center;"><div style="font-size:20px;font-weight:700;letter-spacing:-1px;line-height:1;color:#d97706;">9</div><div style="font-size:9px;color:#6b6b67;text-transform:uppercase;letter-spacing:.3px;">Só 1ª Fase</div></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:5px;">
+          <div style="display:flex;align-items:center;gap:7px;"><div style="font-size:10px;color:#6b6b67;width:155px;">Encontrados (de 85)</div><div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:38.8%;height:100%;background:#ec4899;border-radius:3px;"></div></div><div style="font-size:10px;font-weight:700;width:38px;text-align:right;color:#2563eb;">38,8%</div></div>
+          <div style="display:flex;align-items:center;gap:7px;"><div style="font-size:10px;color:#6b6b67;width:155px;">Aprovados ambas (de 85)</div><div style="flex:1;background:#e2e8f0;border-radius:3px;height:7px;overflow:hidden;"><div style="width:28.2%;height:100%;background:#16a34a;border-radius:3px;"></div></div><div style="font-size:10px;font-weight:700;width:38px;text-align:right;color:#2563eb;">28,2%</div></div>
+        </div>
+      </div>
+    </div>
+    <div style="border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,.08);">
+      <table style="width:100%;border-collapse:collapse;">
+        <thead style="background:#f8f7f4;">
+          <tr>
+            <th style="padding:9px 12px;text-align:left;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Campus</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Pres. Simulado</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Encontrados Editais</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">% Encontrados</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Aprov. 1ª Fase</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Aprov. Ambas</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">% Ambas / Pres.</th>
+            <th style="padding:9px 12px;text-align:right;font-size:10px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.4px;border-bottom:1px solid rgba(0,0,0,.08);">Só 1ª Fase</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#dbeafe;color:#1d4ed8;">Asa Norte</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">176</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">46</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">28,1%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">46</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;color:#15803d;font-weight:700;">32</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">18,2%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">14</td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#fce7f3;color:#9d174d;">Taguatinga</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">85</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">33</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">38,8%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">33</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;color:#15803d;font-weight:700;">24</td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">28,2%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">9</td>
+          </tr>
+          <tr style="font-weight:700;background:#f8f7f4;">
+            <td style="padding:10px 12px;font-size:12px;"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#f1f5f9;color:#334155;">Total</span></td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">261</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">79</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;"><span style="color:#2563eb;font-weight:700;">30,3%</span></td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">79</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;color:#15803d;">56</td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;"><span style="color:#2563eb;font-weight:700;">21,5%</span></td>
+            <td style="padding:10px 12px;font-size:12px;text-align:right;">23</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="font-size:10px;color:#6b6b67;margin-top:8px;padding:6px 10px;background:#fef3c7;border-radius:6px;">
+      🔍 Metodologia: Busca por correspondência de nomes (fuzzy match) com critério ≥2 partes do nome em comum e ≥60% de cobertura, entre o 3º Simulado e o Edital de Aprovados do Exame 47 — DF. Resultados podem conter falsos positivos ou falsos negativos por variações de grafia. <strong>Nenhum dado individual é exibido</strong> — apenas totais agregados.
+    </div>
+  </div>
+</div>
+<!-- ==================== FIM EXAME OAB ==================== -->
+
 <div class="view" id="page-nova-edicao">
   <div class="section-title">Importar nova edição</div>
-  <p class="section-sub">Anexe os dois arquivos da edição — o painel lê, calcula e classifica tudo automaticamente</p>
+  <p class="section-sub">Importe um arquivo JSON pré-processado com os dados da edição. Use o script <code>processar_edicao.py</code> para gerar o JSON a partir dos arquivos originais.</p>
 
-  <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;">
-    <div style="font-size:14px;font-weight:600;margin-bottom:16px;">Informações da edição</div>
-    <div class="upload-fields">
-      <div class="field-group">
-        <label>Nome da edição *</label>
-        <input type="text" id="new-label" placeholder="ex: 3ª Edição">
-      </div>
-      <div class="field-group">
-        <label>Data de realização *</label>
-        <input type="date" id="new-data">
-      </div>
-    </div>
-  </div>
-
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px;">
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;">
-      <div style="font-size:14px;font-weight:600;margin-bottom:4px;">📄 Arquivo de questões (.docx)</div>
-      <div style="font-size:12px;color:var(--text2);margin-bottom:14px;">O Word com as 80 questões do simulado, no formato padrão (Q01-08 Ética, Q09-10 Filosofia...).</div>
-      <input type="file" id="file-questoes" accept=".docx" style="display:none;" onchange="handleFileQuestoes(this)">
-      <label for="file-questoes" id="label-questoes" style="display:block;text-align:center;padding:18px;border:1.5px dashed var(--border-strong);border-radius:var(--radius-sm);cursor:pointer;font-size:13px;color:var(--text2);">
-        Clique para selecionar o .docx
-      </label>
+  <div class="chart-card full" style="max-width:640px;margin:0 auto;">
+    <div class="chart-title">📂 Importar Edição (JSON)</div>
+    <div style="font-size:11px;background:#f0fdf4;border-left:3px solid #22c55e;border-radius:0 6px 6px 0;padding:8px 12px;color:#14532d;line-height:1.6;margin-bottom:18px;">
+      <strong>Como usar:</strong><br>
+      1. Execute <code>python processar_edicao.py planilha.xlsx gabarito.docx</code> na sua máquina<br>
+      2. O script gera um arquivo <code>edicao_N.json</code><br>
+      3. Clique em "Escolher arquivo" abaixo e selecione o JSON gerado<br>
+      4. Os dados serão carregados e salvos automaticamente
     </div>
 
-    <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;">
-      <div style="font-size:14px;font-weight:600;margin-bottom:4px;">📊 Planilha de resultados (.xlsx)</div>
-      <div style="font-size:12px;color:var(--text2);margin-bottom:14px;">A planilha exportada com aba "Resultados" contendo gabarito e respostas dos participantes.</div>
-      <input type="file" id="file-planilha" accept=".xlsx,.xls" style="display:none;" onchange="handleFilePlanilha(this)">
-      <label for="file-planilha" id="label-planilha" style="display:block;text-align:center;padding:18px;border:1.5px dashed var(--border-strong);border-radius:var(--radius-sm);cursor:pointer;font-size:13px;color:var(--text2);">
-        Clique para selecionar o .xlsx
-      </label>
+    <div id="nova-edicao-upload-area" style="border:2px dashed #c9c9c0;border-radius:10px;padding:30px;text-align:center;cursor:pointer;background:#fafaf8;transition:border-color .2s;" onclick="document.getElementById('input-json-edicao').click()">
+      <div style="font-size:28px;margin-bottom:8px;">📄</div>
+      <div style="font-size:13px;font-weight:600;color:#374151;margin-bottom:4px;">Clique para selecionar o arquivo JSON</div>
+      <div style="font-size:11px;color:#9b9b8e;">Formato: <code>edicao_N.json</code> gerado pelo script <code>processar_edicao.py</code></div>
     </div>
-  </div>
+    <input type="file" id="input-json-edicao" accept=".json" style="display:none;" onchange="importarEdicaoJSON(this)">
 
-  <div id="preview-box" style="display:none;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:20px;">
-    <div style="font-size:14px;font-weight:600;margin-bottom:12px;">Pré-visualização</div>
-    <div id="preview-content" style="font-size:13px;color:var(--text2);line-height:1.8;"></div>
-  </div>
+    <div id="nova-edicao-status" style="display:none;margin-top:14px;padding:12px 16px;border-radius:8px;font-size:12px;line-height:1.6;"></div>
 
-  <div id="import-msg" style="display:none;padding:12px 16px;border-radius:var(--radius-sm);margin-bottom:16px;font-size:13px;"></div>
+    <div style="margin-top:20px;border-top:1px solid rgba(0,0,0,.07);padding-top:16px;">
+      <div style="font-size:11px;font-weight:600;color:#6b6b67;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px;">Edições carregadas</div>
+      <div id="nova-edicao-lista" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
 
-  <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:0;">
-    <button class="upload-btn" id="btn-importar" onclick="importarEdicaoArquivos()" style="padding:11px 28px;font-size:14px;opacity:0.5;pointer-events:none;">Importar edição</button>
-    <button id="btn-exportar" onclick="exportarHTML()" style="display:none;padding:11px 28px;font-size:14px;background:#1a7a4a;border:none;border-radius:6px;color:white;font-weight:600;cursor:pointer;">⬇ Baixar arquivo atualizado</button>
-  </div>
-
-  <div style="background:var(--surface2);border-radius:var(--radius);padding:20px;margin-top:28px;">
-    <div style="font-size:13px;font-weight:600;margin-bottom:8px;">Como funciona</div>
-    <div style="font-size:12px;color:var(--text2);line-height:1.8;">
-      1. Anexe o <strong>arquivo .docx</strong> com as questões da nova edição (mesmo padrão de faixas: Q01-08 Ética, Q09-10 Filosofia, etc.).<br>
-      2. Anexe a <strong>planilha .xlsx</strong> de resultados, com o gabarito na linha 2 e as respostas dos participantes nas linhas seguintes.<br>
-      3. Preencha nome e data da edição, confira a pré-visualização e clique em <strong>Importar edição</strong>.<br>
-      4. O painel calcula acertos, médias, distribuição e já classifica cada questão por <strong>disciplina</strong> automaticamente. O campo <strong>tema</strong> específico fica marcado como "A definir" — edite manualmente depois na aba Disciplinas, se desejar.<br>
-      5. Clique em <strong>⬇ Baixar arquivo atualizado</strong> → salve como <code>index.html</code>.<br>
-      6. No GitHub, abra o repositório → clique no arquivo <code>index.html</code> → ícone de lápis → <strong>Upload file</strong> → substitua e clique em <strong>Commit changes</strong>. Em ~1 minuto o painel online estará atualizado.
+    <div style="margin-top:20px;border-top:1px solid rgba(0,0,0,.07);padding-top:16px;text-align:center;">
+      <button onclick="resetarDados()" style="padding:8px 18px;border-radius:6px;border:1px solid #fca5a5;background:#fff5f5;color:#dc2626;font-size:11px;font-weight:600;cursor:pointer;">
+        🗑️ Resetar todos os dados (volta ao padrão)
+      </button>
     </div>
   </div>
 </div>
@@ -412,19 +752,22 @@ const DISC_MAP = {
   1: ["Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Filosofia do Direito", "Filosofia do Direito", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direitos Humanos", "Direitos Humanos", "Direito Eleitoral", "Direito Eleitoral", "Direito Internacional", "Direito Internacional", "Direito Financeiro", "Direito Financeiro", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Ambiental", "Direito Ambiental", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito da Criança e do Adolescente", "Direito da Criança e do Adolescente", "Direito do Consumidor", "Direito do Consumidor", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Direito Previdenciário", "Direito Previdenciário", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho"],
   2: ["Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Filosofia do Direito", "Filosofia do Direito", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direitos Humanos", "Direitos Humanos", "Direito Eleitoral", "Direito Eleitoral", "Direito Internacional", "Direito Internacional", "Direito Financeiro", "Direito Financeiro", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Ambiental", "Direito Ambiental", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito da Criança e do Adolescente", "Direito da Criança e do Adolescente", "Direito do Consumidor", "Direito do Consumidor", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Direito Previdenciário", "Direito Previdenciário", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho"],
   3: ["\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "\u00c9tica e Estatuto", "Filosofia do Direito", "Filosofia do Direito", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direitos Humanos", "Direitos Humanos", "Direito Eleitoral", "Direito Eleitoral", "Direito Internacional", "Direito Internacional", "Direito Financeiro", "Direito Financeiro", "Direito Tribut\u00e1rio", "Direito Tribut\u00e1rio", "Direito Tribut\u00e1rio", "Direito Tribut\u00e1rio", "Direito Tribut\u00e1rio", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Ambiental", "Direito Ambiental", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito da Crian\u00e7a e do Adolescente", "Direito da Crian\u00e7a e do Adolescente", "Direito do Consumidor", "Direito do Consumidor", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Direito Previdenci\u00e1rio", "Direito Previdenci\u00e1rio", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho"]
-};
+,
+  4: ["Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Ética e Estatuto", "Filosofia do Direito", "Filosofia do Direito", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direito Constitucional", "Direitos Humanos", "Direitos Humanos", "Direito Eleitoral", "Direito Eleitoral", "Direito Internacional", "Direito Internacional", "Direito Financeiro", "Direito Financeiro", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Tributário", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Administrativo", "Direito Ambiental", "Direito Ambiental", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito Civil", "Direito da Criança e do Adolescente", "Direito da Criança e do Adolescente", "Direito do Consumidor", "Direito do Consumidor", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Direito Empresarial", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Processo Civil", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Direito Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Processo Penal", "Direito Previdenciário", "Direito Previdenciário", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Direito do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho", "Processo do Trabalho"]};
 
 const DISC_DIST = {
   1: {"Ética e Estatuto": 8, "Filosofia do Direito": 2, "Direito Constitucional": 6, "Direitos Humanos": 2, "Direito Eleitoral": 2, "Direito Internacional": 2, "Direito Financeiro": 2, "Direito Tributário": 5, "Direito Administrativo": 5, "Direito Ambiental": 2, "Direito Civil": 6, "Direito da Criança e do Adolescente": 2, "Direito do Consumidor": 2, "Direito Empresarial": 4, "Processo Civil": 6, "Direito Penal": 6, "Processo Penal": 6, "Direito Previdenciário": 2, "Direito do Trabalho": 5, "Processo do Trabalho": 5},
   2: {"Ética e Estatuto": 8, "Filosofia do Direito": 2, "Direito Constitucional": 6, "Direitos Humanos": 2, "Direito Eleitoral": 2, "Direito Internacional": 2, "Direito Financeiro": 2, "Direito Tributário": 5, "Direito Administrativo": 5, "Direito Ambiental": 2, "Direito Civil": 6, "Direito da Criança e do Adolescente": 2, "Direito do Consumidor": 2, "Direito Empresarial": 4, "Processo Civil": 6, "Direito Penal": 6, "Processo Penal": 6, "Direito Previdenciário": 2, "Direito do Trabalho": 5, "Processo do Trabalho": 5},
   3: {"\u00c9tica e Estatuto": 8, "Filosofia do Direito": 2, "Direito Constitucional": 6, "Direitos Humanos": 2, "Direito Eleitoral": 2, "Direito Internacional": 2, "Direito Financeiro": 2, "Direito Tribut\u00e1rio": 5, "Direito Administrativo": 5, "Direito Ambiental": 2, "Direito Civil": 6, "Direito da Crian\u00e7a e do Adolescente": 2, "Direito do Consumidor": 2, "Direito Empresarial": 4, "Processo Civil": 6, "Direito Penal": 6, "Processo Penal": 6, "Direito Previdenci\u00e1rio": 2, "Direito do Trabalho": 5, "Processo do Trabalho": 5}
-};
+,
+  4: {"Ética e Estatuto": [54.2, 45.8, 85.7, 50.7, 82.3, 85.2, 52.7, 28.1], "Filosofia do Direito": [29.1, 39.4], "Direito Constitucional": [49.8, 21.2, 57.6, 48.8, 95.6, 55.7], "Direitos Humanos": [50.2, 77.8], "Direito Eleitoral": [14.3, 52.7], "Direito Internacional": [23.6, 57.1], "Direito Financeiro": [57.6, 25.6], "Direito Tributário": [18.2, 40.4, 54.7, 75.4, 30.0], "Direito Administrativo": [31.5, 70.0, 24.1, 74.9, 36.5], "Direito Ambiental": [88.7, 76.4], "Direito Civil": [28.6, 61.1, 42.9, 70.0, 83.3, 74.4], "Direito da Criança e do Adolescente": [50.7, 55.7], "Direito do Consumidor": [86.2, 65.5], "Direito Empresarial": [15.3, 19.2, 80.8, 28.6], "Processo Civil": [57.1, 25.1, 45.8, 79.8, 73.9, 78.8], "Direito Penal": [68.0, 69.5, 69.0, 54.2, 59.1, 35.5], "Processo Penal": [65.0, 55.2, 64.0, 51.2, 37.4, 67.0], "Direito Previdenciário": [80.8, 25.1], "Direito do Trabalho": [74.4, 51.7, 45.8, 20.2, 49.8], "Processo do Trabalho": [54.2, 76.8, 59.6, 13.3, 54.2]}};
 
 const TEMA_MAP = {
   1: ["Processo disciplinar / Representação", "Estrutura da OAB / Conselhos", "Recursos disciplinares / Efeito suspensivo", "Publicidade e propaganda profissional", "Sanções disciplinares / Reabilitação", "Impedimento e conflito de interesses", "Mandato / Procuração", "Honorários advocatícios", "Contratualismo / Hobbes", "Teoria da Justiça / Aristóteles", "Estrutura do Judiciário / CNJ", "Emenda constitucional / Requisitos", "Estado de defesa e estado de sítio", "Processo legislativo / Imunidade parlamentar", "Controle de constitucionalidade", "Tribunal de Contas da União / TCU", "Direitos indígenas / Terras indígenas", "Responsabilidade do Estado / Direito à saúde", "Gastos de campanha eleitoral", "Coligações e alianças partidárias", "Cooperação jurídica internacional / Mercosul", "Direito Internacional Privado / Família", "Precatórios / Execução contra a Fazenda", "Lei Orçamentária Anual / LOA", "Competência tributária / Contribuições sociais", "ICMS / Anterioridade tributária", "Jurisprudência tributária / STF", "Repetição do indébito tributário", "Concessão de serviço público / Tributação", "Licitação / Concessão de rodovia", "Homicídio praticado por agente estatal", "Empresa pública / Precatórios", "Servidor público / Substituição temporária", "Responsabilidade civil do Estado / Obra pública", "Competência municipal / Meio ambiente", "Ação civil pública / Meio ambiente", "Responsabilidade civil / Produto defeituoso", "Responsabilidade civil / Transporte aéreo", "Família / Separação e novo casamento", "Contratos / Empreitada", "Direito de família / Regime de bens", "Responsabilidade civil / Acidente de trânsito", "Guarda e tutela / Falecimento de genitor", "Adoção / Guarda judicial", "Publicidade comparativa", "Contrato de consumo / Pagamento", "Títulos de crédito / Letra de câmbio e endosso", "Recuperação judicial / Administrador judicial", "Empresário individual / Incapacidade civil", "Títulos de crédito / Duplicata", "Legitimidade passiva / Substituição processual", "Cumulação de pedidos e competência", "Execução de título extrajudicial", "Apelação / Desistência do recurso", "Gratuidade de justiça", "Impedimento e suspeição do advogado", "Funcionário público / Peculato", "Erro de tipo / Aberratio ictus", "Extinção da punibilidade / Prescrição", "Furto / Circunstâncias e qualificadoras", "Falsidade ideológica", "Concussão e corrupção passiva", "Lei Maria da Penha / Violência doméstica", "Incidente de insanidade mental", "Ação penal privada / Perempção", "Crime tributário / Resposta à acusação", "Lesão corporal / Representação", "Tribunal do Júri / Quesitação", "Salário-maternidade / Regime Geral", "Salário e remuneração / Gorjeta", "Vale-transporte", "Acidente de trabalho / Auxílio-doença acidentário", "Transferência de empregado", "Licenças / Casamento e luto", "Jornada / Empregada doméstica", "Rescisão / Plano de saúde como salário", "Execução trabalhista / Liquidação de sentença", "Competência Justiça do Trabalho / INSS", "Extinção do processo / Litispendência", "Menor aprendiz / Rescisão contratual"],
   2: ["Processo disciplinar / Representação", "Estrutura da OAB / Conselhos", "Recursos disciplinares / Efeito suspensivo", "Publicidade e propaganda profissional", "Sanções disciplinares / Reabilitação", "Impedimento e conflito de interesses", "Mandato / Procuração", "Honorários advocatícios", "Lacunas e completude do ordenamento / Bobbio", "Princípios e regras / Dworkin", "Controle de constitucionalidade / Recepção", "Súmula vinculante / Administração pública", "PEC / Cláusulas pétreas / Voto obrigatório", "Nacionalidade / Naturalização", "Mutação constitucional / ADI", "Imunidade parlamentar / Foro por prerrogativa", "Greve de policiais militares", "Refugiados / Reunificação familiar", "Coligações para eleição municipal", "Fidelidade partidária / Deputada estadual", "Revalidação de diploma estrangeiro", "Imunidade de jurisdição / Embaixada", "Imunidade tributária / Entidade privada", "Lei Orçamentária / Créditos adicionais", "IPTU / Prescrição e execução fiscal", "ICMS / Parcelamento de débito", "IPTU / Progressividade de alíquotas", "Lançamento tributário / Retroatividade", "Execução fiscal / Seguro-garantia", "Servidor público / Acumulação de cargos", "Estabilidade / Avaliação de desempenho", "Concessão de serviço público / Subconcessão", "Concessão / Responsabilidade civil concessionária", "Aposentadoria voluntária / TCU", "Ação civil pública / Legitimidade ativa", "Cadastro Ambiental Rural / CAR", "Estabelecimento comercial / Trespasse", "Consumidor / Vícios do produto / Prazo", "Responsabilidade civil / Res in custodia", "Responsabilidade civil / Caso fortuito", "Contratos / Comodato", "Direito real / Passagem forçada", "Guarda / Dissolução de união estável", "Adoção unilateral / Herança", "Score de crédito / LGPD", "Transporte aéreo / Extravio de bagagem", "Trespasse / Sucessão de dívidas", "Nota promissória / Aval", "Falência / Ação de execução em curso", "Nome empresarial / Firma individual", "Competência / Exceção de incompetência", "Prazos processuais / Contestação", "Ação coletiva / Dano moral coletivo", "Juizados Especiais / Competência", "Cumprimento de sentença / Multa e honorários", "Juizado Especial Cível / Recurso inominado", "Homicídio / Feminicídio", "Peculato / Funcionário de sociedade de economia mista", "Livramento condicional / Revogação", "Concurso de crimes / Detração penal", "Execução penal / Remição de pena", "Crime continuado / Concurso de crimes", "ECA / Contravenção penal / Adolescente", "Júri / Confissão e qualificadoras", "Crimes sexuais / Ação penal pública", "Prisão preventiva / Excesso de prazo", "Furto / Reincidência e atenuantes", "Prescrição / Causas interruptivas", "Salário-família e salário-maternidade", "Pensão por morte / Regime Geral", "Trabalho infantil / Aprendiz", "Suspensão do contrato de trabalho / Lay-off", "Equiparação salarial", "Estabilidade / Doença ocupacional", "Teletrabalho e trabalho externo / Jornada", "Citação / Notificação citatória trabalhista", "Revelia trabalhista / Efeitos", "Dispensa por justa causa / Prova documental", "Fiscalização do trabalho / Auto de infração", "Rescisão / Recolhimentos previdenciários"],
   3: ["Sociedade de advogados / Impedimentos e incompatibilidades", "Busca e apreensão em escritório / Prerrogativas da OAB", "Urgência e procuração / Atuação sem mandato", "Assessoria jurídica / Contrato de honorários e mandato", "Graduação no exterior / Requisitos para inscrição na OAB", "Advogada gestante / Direitos específicos", "Advocacia pro bono / Prestação gratuita de serviços", "Sociedade de advogados / Sócio com cargo eletivo", "Poder disciplinar / Foucault — Vigiar e Punir", "Escola da Exegese / Código Civil de Napoleão", "Processo legislativo estadual / Princípio da simetria", "Competência / Ação contra Estado estrangeiro", "ADC julgada improcedente / Reclamação constitucional", "Liberdade religiosa / Assistência espiritual em hospital", "Emenda constitucional / Novo direito social", "Educação básica municipal / Competência legislativa", "CADH / SIDH — Violação de direitos", "Estado de emergência / Suspensão de garantias judiciais", "Eleições federais e estaduais / Propaganda e gastos", "Coligação partidária / Eleição municipal majoritária", "Direito Internacional Privado / Domicílio e capacidade", "Direito Internacional Privado / Contratos internacionais", "Impasse entre Executivo e Congresso / Lei orçamentária", "Precatórios / Execução contra a Fazenda Pública", "Dissolução de sociedade limitada / Responsabilidade dos sócios", "Tributação de bicicletas elétricas / Analogia tributária", "Condomínio / Extinção e venda de imóvel herdado", "Certidão negativa de débito / IPTU", "Execução fiscal / Penhora e arrematação", "Responsabilidade do Estado / Intervenção em serviço público", "Servidor público federal / Atos administrativos e hierarquia", "Aposentadoria / Regime previdenciário do servidor público", "Ato administrativo / Controle e invalidação", "Concurso público / Aprovação e nomeação", "Licença ambiental / Indeferimento e responsabilidade", "Condomínio residencial / Gestão e responsabilidade", "Guarda compartilhada / Alimentos e separação", "Comodato / Responsabilidade por dano à coisa emprestada", "Compra e venda / Pagamento e inadimplemento", "Responsabilidade civil / Acidente de trânsito — vítimas", "Herança / Venda de imóvel por herdeiros", "Hipoteca / Garantia real e execução", "Adoção unilateral / Herança e filiação", "Alimentos / Ação de alimentos — orientação ao cliente", "Transporte aéreo / Extravio de bagagem e CDC vs Convenção de Varsóvia", "Plano de saúde / Depósito caução e cláusula limitadora abusiva", "Contrato de comissão / Obrigações e responsabilidade", "Transformação de empresa individual / Sociedade empresária", "Registro Público de Empresas / Juntas Comerciais", "Quotas de sociedade limitada / Aquisição e responsabilidade", "Recuperação judicial / Habilitação de crédito", "Improbidade administrativa / Ação e sanções", "Ação de exigir contas / Rito e fases procedimentais", "Desconsideração da personalidade jurídica / Sócios", "Ação de alimentos / Prisão civil por inadimplemento", "Responsabilidade civil / Acidente de trabalho", "Latrocínio tentado / Dosimetria da pena", "Prescrição penal / Homicídio simples — cálculo dos prazos", "Legítima defesa de terceiro / Excludente de ilicitude", "Tráfico de drogas / Abordagem policial e prova", "Peculato / Funcionário público e bem da autarquia", "Crime ambiental / Bombeiro e fauna silvestre", "Furto simples / Concurso de agentes — extinção da punibilidade", "Furto / Suspensão condicional do processo", "Estelionato em coautoria / Procedimento e defesa", "Prova digital / Acesso a celular desbloqueado", "Crimes contra o patrimônio / Receptação e boa-fé", "Competência territorial / Domicílio e local do fato", "Pensão por morte / Cônjuge — RGPS", "Contribuinte individual / Recolhimento previdenciário", "Teletrabalho e trabalho externo / Jornada e controle", "Doença ocupacional / Auxílio-acidente e reintegração", "Reclamação trabalhista / Defesa do reclamado", "Dispensa sem justa causa / Verbas rescisórias — instrutor", "Caseiro em chácara urbana / Vínculo empregatício", "Extinção do contrato / Cálculo das verbas rescisórias", "Fiscalização do trabalho / Auto de infração e defesa", "Reclamação trabalhista / Honorários advocatícios", "Dissídio coletivo / Negociação e arbitragem", "Rescisão consensual / Acordo e homologação trabalhista"]
-};
+,
+  4: ["Impedimento e incompatibilidade / Deputado Federal e advocacia contra ente público", "Sociedade unipessoal de advocacia / Constituição e requisitos legais", "Processo disciplinar OAB / Garantias do representado e pena de censura", "Sigilo profissional e defesa / Acesso a autos e prisão cautelar", "Honorários advocatícios / Quota-litis e repartição com terceiros", "Privilégios e prerrogativas do advogado / Embarque em aeroporto e identidade profissional", "Investigação sigilosa / Acesso do advogado a autos e cliente preso", "Infração disciplinar / Assédio sexual e exclusão da OAB", "Escola da Exegese / Positivismo jurídico e interpretação do Código de Napoleão", "Kant / Imperativo categórico e autonomia da vontade", "Intervenção federal / Saúde pública e requisição de intervenção", "Consumidor vs. instituição financeira / Competência legislativa e direito do consumidor", "Lei estadual de Direito Financeiro / Competência legislativa concorrente", "Convocação de Ministro de Estado / CPI permanente e prerrogativas parlamentares", "Estado de necessidade coletivo / Intervenção em propriedade privada durante calamidade", "Decreto autônomo presidencial / Organização e funcionamento da administração", "Direito Humano à Igualdade / Standards internacionais e discriminação", "Direito da criança à educação inclusiva / Deficiência e sistema educacional", "Candidatura a governador / Captação ilícita de sufrágio e recursos de campanha", "Registro de candidatura / Desincompatibilização e cargo eletivo de Prefeito", "Contrato internacional / Lei aplicável e domicílio das partes", "Direito de imagem de artista / Filme no exterior e convenção de Roma", "Despesa total de pessoal / Limite da LRF e medidas de ajuste", "IPTU / Revogação de isenção e irretroatividade tributária", "Lançamento tributário / Decadência e prazo para constituição do crédito", "ISS / Responsabilidade do tomador de serviços como retenção na fonte", "ISS sobre serviços / Município competente e local da prestação", "Impugnação de lançamento / Prazo e suspensão da exigibilidade", "Calamidade pública / Prorrogação de prazo para pagamento de tributos federais", "Acumulação ilícita de cargos / Estabilidade e processo administrativo", "Concessão de serviços públicos / Obrigações do concessionário e rescisão", "Tombamento / Procedimento e restrições ao direito de propriedade", "Licença de obra / Estabilidade e revogação de atos administrativos", "Servidor celetista de empresa pública / Responsabilidade e sanção disciplinar", "Tragédias climáticas / Responsabilidade objetiva e dano ambiental", "Atividade empresarial e proteção ambiental / Licenciamento e área protegida", "Responsabilidade civil / Acidente de trânsito e dano a terceiros", "Responsabilidade civil do arquiteto / Contrato de prestação de serviço e vício", "LGPD / Coleta de dados pessoais por pessoa física e exceções", "Testamento / Legado de imóvel e fideicomisso", "Filiação / Filho nascido após a morte do pai e reconhecimento póstumo", "Direito real de laje / Constituição e obrigações do titular", "Poder familiar / Adolescente em vulnerabilidade e guarda pela tia", "Reconhecimento de paternidade / Adolescente sem registro e direitos", "CDC / Rotulagem de alimentos e publicidade enganosa", "CDC / Lançamento de produto e dever de informação sobre composição", "Sociedade limitada / Sócios e retirada com apuração de haveres", "Sociedade irregular / Falta de registro e responsabilidade dos sócios", "Empresário individual / Domicílio e local de registro", "Falência / Administradora e sócia de sociedade limitada em recuperação", "Responsabilidade civil / Ação coletiva em arena e dano a público", "Litisconsórcio / Ação de responsabilidade civil com litisconsortes", "Ação contra a União / Fornecimento de remédios e tutela de urgência", "Alienação parental / Ação de regulamentação de visitas e guarda compartilhada", "Ação de indenização de servidora aposentada / Prescrição e direito adquirido", "Consignação em pagamento / Ação de locatário contra locadora recusante", "Lesão corporal / Manifestação social e excludente de ilicitude", "Reincidência / Crime culposo anterior e nova condenação", "Extraterritorialidade / Crime praticado no exterior e princípio da personalidade", "Apropriação indébita / Administração de proventos de pensão e herança", "Homicídio / Estrangeiro e princípio da territorialidade", "Feminicídio / Marido e qualificadora por razão de sexo feminino", "Flagrante / Tentativa de fraude em banco público e abordagem", "Competência / Indígenas integrados e foro especial", "Tribunal do Júri / Quesitação e pena de 15 anos", "Furto qualificado / Rompimento de obstáculo e flagrante em residência", "Conexão processual / Furto e distribuição do processo", "Pena / Concurso de agentes em crime de tráfico e compartilhamento de pena", "Acidente de trabalho / Empregada doméstica e trajeto para o trabalho", "Contribuinte individual / Profissional liberal autônomo e recolhimento ao INSS", "Fraude trabalhista / Sócia que se afasta e contrato de trabalho disfarçado", "Salário / Adicional de insalubridade e base de cálculo", "PDV / Plano de demissão voluntária e quitação plena de direitos", "Auxílio por incapacidade temporária / Alta médica e retorno ao trabalho", "Gestante / Estabilidade provisória e demissão sem justa causa", "Reclamação trabalhista / Prescrição e cálculo de horas extras", "Honorários sucumbenciais / Reclamação trabalhista e condenação de beneficiário da justiça gratuita", "Execução trabalhista / Penhora e impenhorabilidade de bens", "Rescisão indireta / Falta grave do empregador e prazo prescricional", "Responsabilidade subsidiária / Sócia retirante e dívidas trabalhistas após a saída"]};
 
 const DATA_KEY = 'oab_pro_edicoes';
 
@@ -2539,7 +2882,727 @@ const DADOS_INICIAIS = [
       91.2
     ]
   }
+,
+  {
+  "id": 4,
+  "label": "4ª Edição",
+  "data": "31/10/2026",
+  "n_questoes": 80,
+  "n_inscritos": 203,
+  "n_presentes": 203,
+  "n_ausentes": 0,
+  "stats": {
+    "n": 203,
+    "media": 42.9,
+    "mediana": 53.8,
+    "dp": 13.1,
+    "maximo": 91.2,
+    "minimo": 21.2,
+    "apr50": 137,
+    "apr70": 20,
+    "pct50": 67.5,
+    "pct70": 9.9
+  },
+  "dist": {
+    "0-20": 0,
+    "20-30": 6,
+    "30-40": 21,
+    "40-50": 39,
+    "50-60": 75,
+    "60-70": 42,
+    "70-80": 13,
+    "80+": 7
+  },
+  "questoes": [
+    {
+      "q": "Q01",
+      "gab": "C",
+      "pct": 54.2,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q02",
+      "gab": "A",
+      "pct": 45.8,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q03",
+      "gab": "C",
+      "pct": 85.7,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q04",
+      "gab": "A",
+      "pct": 50.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q05",
+      "gab": "C",
+      "pct": 82.3,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q06",
+      "gab": "B",
+      "pct": 85.2,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q07",
+      "gab": "C",
+      "pct": 52.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q08",
+      "gab": "C",
+      "pct": 28.1,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q09",
+      "gab": "B",
+      "pct": 29.1,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q10",
+      "gab": "D",
+      "pct": 39.4,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q11",
+      "gab": "C",
+      "pct": 49.8,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q12",
+      "gab": "D",
+      "pct": 21.2,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q13",
+      "gab": "C",
+      "pct": 57.6,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q14",
+      "gab": "A",
+      "pct": 48.8,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q15",
+      "gab": "B",
+      "pct": 95.6,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q16",
+      "gab": "C",
+      "pct": 55.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q17",
+      "gab": "D",
+      "pct": 50.2,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q18",
+      "gab": "A",
+      "pct": 77.8,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q19",
+      "gab": "D",
+      "pct": 14.3,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q20",
+      "gab": "C",
+      "pct": 52.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q21",
+      "gab": "D",
+      "pct": 23.6,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q22",
+      "gab": "C",
+      "pct": 57.1,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q23",
+      "gab": "D",
+      "pct": 57.6,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q24",
+      "gab": "C",
+      "pct": 25.6,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q25",
+      "gab": "C",
+      "pct": 18.2,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q26",
+      "gab": "B",
+      "pct": 40.4,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q27",
+      "gab": "A",
+      "pct": 54.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q28",
+      "gab": "B",
+      "pct": 75.4,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q29",
+      "gab": "A",
+      "pct": 30.0,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q30",
+      "gab": "D",
+      "pct": 31.5,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q31",
+      "gab": "C",
+      "pct": 70.0,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q32",
+      "gab": "A",
+      "pct": 24.1,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q33",
+      "gab": "D",
+      "pct": 74.9,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q34",
+      "gab": "C",
+      "pct": 36.5,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q35",
+      "gab": "D",
+      "pct": 88.7,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q36",
+      "gab": "A",
+      "pct": 76.4,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q37",
+      "gab": "B",
+      "pct": 28.6,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q38",
+      "gab": "A",
+      "pct": 61.1,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q39",
+      "gab": "B",
+      "pct": 42.9,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q40",
+      "gab": "A",
+      "pct": 70.0,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q41",
+      "gab": "D",
+      "pct": 83.3,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q42",
+      "gab": "B",
+      "pct": 74.4,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q43",
+      "gab": "B",
+      "pct": 50.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q44",
+      "gab": "A",
+      "pct": 55.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q45",
+      "gab": "A",
+      "pct": 86.2,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q46",
+      "gab": "A",
+      "pct": 65.5,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q47",
+      "gab": "A",
+      "pct": 15.3,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q48",
+      "gab": "B",
+      "pct": 19.2,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q49",
+      "gab": "B",
+      "pct": 80.8,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q50",
+      "gab": "B",
+      "pct": 28.6,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q51",
+      "gab": "C",
+      "pct": 57.1,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q52",
+      "gab": "D",
+      "pct": 25.1,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q53",
+      "gab": "C",
+      "pct": 45.8,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q54",
+      "gab": "A",
+      "pct": 79.8,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q55",
+      "gab": "B",
+      "pct": 73.9,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q56",
+      "gab": "D",
+      "pct": 78.8,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q57",
+      "gab": "C",
+      "pct": 68.0,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q58",
+      "gab": "D",
+      "pct": 69.5,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q59",
+      "gab": "C",
+      "pct": 69.0,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q60",
+      "gab": "C",
+      "pct": 54.2,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q61",
+      "gab": "D",
+      "pct": 59.1,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q62",
+      "gab": "C",
+      "pct": 35.5,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q63",
+      "gab": "D",
+      "pct": 65.0,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q64",
+      "gab": "D",
+      "pct": 55.2,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q65",
+      "gab": "A",
+      "pct": 64.0,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q66",
+      "gab": "B",
+      "pct": 51.2,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q67",
+      "gab": "A",
+      "pct": 37.4,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q68",
+      "gab": "B",
+      "pct": 67.0,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q69",
+      "gab": "B",
+      "pct": 80.8,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q70",
+      "gab": "A",
+      "pct": 25.1,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q71",
+      "gab": "C",
+      "pct": 74.4,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q72",
+      "gab": "B",
+      "pct": 51.7,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q73",
+      "gab": "A",
+      "pct": 45.8,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q74",
+      "gab": "A",
+      "pct": 20.2,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q75",
+      "gab": "C",
+      "pct": 49.8,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q76",
+      "gab": "C",
+      "pct": 54.2,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q77",
+      "gab": "C",
+      "pct": 76.8,
+      "dif": "Fácil"
+    },
+    {
+      "q": "Q78",
+      "gab": "B",
+      "pct": 59.6,
+      "dif": "Médio"
+    },
+    {
+      "q": "Q79",
+      "gab": "B",
+      "pct": 13.3,
+      "dif": "Difícil"
+    },
+    {
+      "q": "Q80",
+      "gab": "A",
+      "pct": 54.2,
+      "dif": "Médio"
+    }
+  ],
+  "notas": [
+    62.5,
+    62.5,
+    50,
+    50,
+    87.5,
+    51.2,
+    41.2,
+    67.5,
+    63.8,
+    50,
+    40,
+    33.8,
+    41.2,
+    60,
+    53.8,
+    72.5,
+    61.2,
+    50,
+    41.2,
+    67.5,
+    66.2,
+    66.2,
+    52.5,
+    50,
+    31.2,
+    42.5,
+    42.5,
+    56.2,
+    78.8,
+    25,
+    40,
+    50,
+    60,
+    41.2,
+    76.2,
+    56.2,
+    31.2,
+    56.2,
+    21.2,
+    58.8,
+    57.5,
+    33.8,
+    65,
+    60,
+    51.2,
+    45,
+    43.8,
+    73.8,
+    35,
+    50,
+    56.2,
+    56.2,
+    52.5,
+    56.2,
+    56.2,
+    60,
+    71.2,
+    31.2,
+    86.2,
+    43.8,
+    41.2,
+    61.2,
+    67.5,
+    53.8,
+    58.8,
+    32.5,
+    82.5,
+    52.5,
+    67.5,
+    50,
+    61.2,
+    52.5,
+    52.5,
+    21.2,
+    72.5,
+    53.8,
+    43.8,
+    70,
+    55,
+    36.2,
+    56.2,
+    47.5,
+    62.5,
+    60,
+    30,
+    81.2,
+    51.2,
+    47.5,
+    53.8,
+    51.2,
+    56.2,
+    32.5,
+    75,
+    65,
+    48.8,
+    68.8,
+    40,
+    48.8,
+    63.8,
+    62.5,
+    58.8,
+    53.8,
+    51.2,
+    32.5,
+    56.2,
+    91.2,
+    68.8,
+    60,
+    50,
+    37.5,
+    63.8,
+    55,
+    58.8,
+    56.2,
+    45,
+    42.5,
+    68.8,
+    53.8,
+    63.8,
+    46.2,
+    57.5,
+    57.5,
+    71.2,
+    35,
+    58.8,
+    53.8,
+    67.5,
+    68.8,
+    60,
+    81.2,
+    70,
+    48.8,
+    51.2,
+    58.8,
+    50,
+    58.8,
+    46.2,
+    52.5,
+    56.2,
+    52.5,
+    55,
+    58.8,
+    45,
+    52.5,
+    40,
+    61.2,
+    51.2,
+    72.5,
+    47.5,
+    41.2,
+    48.8,
+    56.2,
+    62.5,
+    65,
+    68.8,
+    55,
+    57.5,
+    60,
+    65,
+    53.8,
+    68.8,
+    26.2,
+    47.5,
+    62.5,
+    52.5,
+    30,
+    22.5,
+    58.8,
+    50,
+    40,
+    27.5,
+    41.2,
+    36.2,
+    48.8,
+    71.2,
+    58.8,
+    31.2,
+    75,
+    42.5,
+    46.2,
+    52.5,
+    38.8,
+    65,
+    31.2,
+    36.2,
+    68.8,
+    52.5,
+    43.8,
+    51.2,
+    80,
+    62.5,
+    56.2,
+    41.2,
+    53.8,
+    37.5,
+    57.5,
+    47.5,
+    55,
+    50,
+    48.8,
+    52.5,
+    43.8,
+    38.8
+  ]
+}
 ];
+
 
 // --- STATE ---
 let edicoes = [];
@@ -2551,7 +3614,7 @@ let qSortAsc = true;
 let charts = {};
 
 function loadData() {
-  const DATA_VERSION = 'v9-disc3fix';
+  const DATA_VERSION = 'v10-ed4';
   const storedVersion = localStorage.getItem(DATA_KEY + '_version');
   const stored = localStorage.getItem(DATA_KEY);
 
@@ -2580,6 +3643,7 @@ function showPage(page) {
   if (page === 'questoes') renderQuestoesPage();
   if (page === 'comparativo') renderComparativo();
   if (page === 'disciplinas') renderDisciplinasPage();
+  if (page === 'nova-edicao') renderNovaeEdicaoLista();
 }
 
 // --- EDITION SELECTOR ---
@@ -3197,90 +4261,7 @@ function updatePreview() {
 }
 
 // --- IMPORTAR NOVA EDIÇÃO A PARTIR DOS ARQUIVOS ---
-function importarEdicaoArquivos() {
-  const label = document.getElementById('new-label').value.trim();
-  const dataStr = document.getElementById('new-data').value;
-
-  if (!label || !dataStr) { showMsg('Preencha o nome e a data da edição.', 'error'); return; }
-  if (!uploadState.planilha) { showMsg('Anexe a planilha de resultados (.xlsx) antes de importar.', 'error'); return; }
-
-  const p = uploadState.planilha;
-  const nq = p.nq;
-  const notas = p.notas;
-  const n = notas.length;
-
-  const mediaCalc = notas.reduce((s,v) => s+v, 0) / n;
-  const media = Math.round(mediaCalc * 10) / 10;
-  const sorted = [...notas].sort((a,b) => a-b);
-  const mediana = n % 2 === 0 ? (sorted[n/2-1]+sorted[n/2])/2 : sorted[Math.floor(n/2)];
-  const dp = Math.round(Math.sqrt(notas.reduce((s,v) => s+(v-mediaCalc)**2, 0)/n) * 10)/10;
-  const maximo = Math.max(...notas);
-  const minimo = Math.min(...notas);
-  const apr50 = notas.filter(v => v >= 50).length;
-  const apr70 = notas.filter(v => v >= 70).length;
-
-  const dist = {'0-20':0,'20-30':0,'30-40':0,'40-50':0,'50-60':0,'60-70':0,'70-80':0,'80+':0};
-  notas.forEach(v => {
-    if(v<20) dist['0-20']++; else if(v<30) dist['20-30']++; else if(v<40) dist['30-40']++;
-    else if(v<50) dist['40-50']++; else if(v<60) dist['50-60']++; else if(v<70) dist['60-70']++;
-    else if(v<80) dist['70-80']++; else dist['80+']++;
-  });
-
-  const questoes = p.gabarito.map((g, i) => {
-    const pct = Math.round(p.acertos[i] / n * 1000) / 10;
-    return { q: `Q${String(i+1).padStart(2,'0')}`, gab: g || '—', pct, dif: pct >= 70 ? 'Fácil' : pct >= 40 ? 'Média' : 'Difícil' };
-  });
-
-  const [y, m, d] = dataStr.split('-');
-  const dataFmt = `${d}/${m}/${y}`;
-  const newId = Math.max(...edicoes.map(e => e.id), 0) + 1;
-
-  const nova = {
-    id: newId, label, data: dataFmt, n_questoes: nq,
-    n_inscritos: n + p.ausentes, n_presentes: n, n_ausentes: p.ausentes,
-    stats: { n, media, mediana: Math.round(mediana*10)/10, dp, maximo, minimo, apr50, apr70, pct50: Math.round(apr50/n*1000)/10, pct70: Math.round(apr70/n*1000)/10 },
-    dist, questoes, notas
-  };
-
-  edicoes.push(nova);
-
-  // Gerar DISC_MAP e TEMA_MAP para a nova edição
-  const discArr = [];
-  const temaArr = [];
-  for (let i = 1; i <= nq; i++) {
-    discArr.push(disciplinaPorQuestao(i));
-    temaArr.push('A definir');
-  }
-  DISC_MAP[newId] = discArr;
-  TEMA_MAP[newId] = temaArr;
-
-  // Calcular DISC_DIST
-  const distDisc = {};
-  discArr.forEach(d => { distDisc[d] = (distDisc[d] || 0) + 1; });
-  DISC_DIST[newId] = distDisc;
-
-  saveData();
-  updateFooter();
-
-  // Reset do formulário
-  document.getElementById('new-label').value = '';
-  document.getElementById('new-data').value = '';
-  document.getElementById('file-questoes').value = '';
-  document.getElementById('file-planilha').value = '';
-  document.getElementById('label-questoes').innerHTML = 'Clique para selecionar o .docx';
-  document.getElementById('label-questoes').style.borderColor = '';
-  document.getElementById('label-questoes').style.color = '';
-  document.getElementById('label-planilha').innerHTML = 'Clique para selecionar o .xlsx';
-  document.getElementById('label-planilha').style.borderColor = '';
-  document.getElementById('label-planilha').style.color = '';
-  document.getElementById('preview-box').style.display = 'none';
-  document.getElementById('btn-importar').style.opacity = '0.5';
-  document.getElementById('btn-importar').style.pointerEvents = 'none';
-  uploadState = { questoesDisc: null, planilha: null, nq: null };
-
-  showMsg(`✓ ${label} importada com sucesso! ${n} participantes processados e disciplinas classificadas automaticamente. Clique em "Baixar arquivo atualizado" para publicar.`, 'success');
-  document.getElementById('btn-exportar').style.display = 'inline-block';
-}
+// importarEdicaoArquivos removido
 
 function exportarHTML() {
   // Pega o HTML completo da página atual
@@ -3536,6 +4517,102 @@ loadData();
 updateFooter();
 currentEdQ = String(edicoes[0]?.id || '1');
 renderVisaoGeral();
+
+// ==================== IMPORT JSON ====================
+function importarEdicaoJSON(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const statusEl = document.getElementById('nova-edicao-status');
+  statusEl.style.display = 'block';
+  statusEl.style.background = '#fffbeb';
+  statusEl.style.border = '1px solid #fde68a';
+  statusEl.style.color = '#78350f';
+  statusEl.textContent = '⏳ Lendo arquivo...';
+
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const json = JSON.parse(e.target.result);
+      const required = ['ed_obj','disc_map','disc_dist','tema_list'];
+      const missing = required.filter(k => !json[k]);
+      if (missing.length) {
+        statusEl.style.background = '#fff5f5';
+        statusEl.style.border = '1px solid #fecaca';
+        statusEl.style.color = '#dc2626';
+        statusEl.textContent = '❌ JSON inválido — campos ausentes: ' + missing.join(', ');
+        return;
+      }
+      const ed = json.ed_obj;
+      const edId = ed.id;
+      const existente = dados.find(d => d.id === edId);
+      if (existente) {
+        dados = dados.filter(d => d.id !== edId);
+        statusEl.textContent = '⚠️ Substituindo edição ' + edId + '...';
+      }
+      dados.push(ed);
+      dados.sort((a,b) => a.id - b.id);
+      DISC_MAP[edId] = json.disc_map;
+      DISC_DIST[edId] = json.disc_dist;
+      TEMA_MAP[edId] = json.tema_list;
+      saveData();
+      buildEdTabs();
+      atualizarVisaoGeral();
+      renderNovaeEdicaoLista();
+      statusEl.style.background = '#f0fdf4';
+      statusEl.style.border = '1px solid #bbf7d0';
+      statusEl.style.color = '#14532d';
+      statusEl.textContent = '✅ Edição ' + (ed.label || (edId + 'ª Edição')) + ' importada! ' + ed.n_presentes + ' alunos, média ' + ed.stats.media.toFixed(1) + '%.';
+    } catch(err) {
+      statusEl.style.background = '#fff5f5';
+      statusEl.style.border = '1px solid #fecaca';
+      statusEl.style.color = '#dc2626';
+      statusEl.textContent = '❌ Erro ao processar JSON: ' + err.message;
+    }
+    input.value = '';
+  };
+  reader.readAsText(file);
+}
+
+function renderNovaeEdicaoLista() {
+  const el = document.getElementById('nova-edicao-lista');
+  if (!el) return;
+  if (!dados || !dados.length) {
+    el.innerHTML = '<span style="font-size:11px;color:#9b9b8e;">Nenhuma edição carregada.</span>';
+    return;
+  }
+  el.innerHTML = dados.map(function(d) {
+    const isPadrao = d.id <= 4;
+    return '<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:6px;background:#f8f7f4;border:1px solid rgba(0,0,0,.06);">'
+      + '<div>'
+      + '<span style="font-size:12px;font-weight:600;color:#374151;">' + (d.label || (d.id + 'ª Edição')) + '</span>'
+      + '<span style="font-size:10px;color:#6b6b67;margin-left:8px;">' + d.data + ' · ' + d.n_presentes + ' alunos · média ' + (d.stats.media||0).toFixed(1) + '%</span>'
+      + '</div>'
+      + (isPadrao
+        ? '<span style="font-size:10px;color:#9b9b8e;padding:3px 8px;">padrão</span>'
+        : '<button onclick="removerEdicao(' + d.id + ')" style="font-size:10px;padding:3px 8px;border-radius:4px;border:1px solid #fca5a5;background:#fff5f5;color:#dc2626;cursor:pointer;">remover</button>')
+      + '</div>';
+  }).join('');
+}
+
+function removerEdicao(edId) {
+  if (!confirm('Remover a edição ' + edId + '?')) return;
+  dados = dados.filter(function(d) { return d.id !== edId; });
+  delete DISC_MAP[edId];
+  delete DISC_DIST[edId];
+  delete TEMA_MAP[edId];
+  saveData();
+  buildEdTabs();
+  atualizarVisaoGeral();
+  renderNovaeEdicaoLista();
+}
+
+function resetarDados() {
+  if (!confirm('Isso vai apagar todos os dados importados e voltar aos dados padrão. Continuar?')) return;
+  localStorage.clear();
+  location.reload();
+}
+// ==================== FIM IMPORT JSON ====================
+
 </script>
 </body>
 </html>
