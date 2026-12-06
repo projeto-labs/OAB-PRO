@@ -709,6 +709,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
     <button class="ed-tab active" onclick="selectEdDisc('1', this)">1ª Edição</button>
     <button class="ed-tab" onclick="selectEdDisc('2', this)">2ª Edição</button>
     <button class="ed-tab" onclick="selectEdDisc('3', this)">3ª Edição</button>
+    <button class="ed-tab" onclick="selectEdDisc('4', this)">4ª Edição</button>
     <button class="ed-tab all-tab" onclick="selectEdDisc('all', this)">Comparativo</button>
   </div>
 
@@ -2888,9 +2889,9 @@ const DADOS_INICIAIS = [
   "label": "4ª Edição",
   "data": "31/10/2026",
   "n_questoes": 80,
-  "n_inscritos": 203,
+  "n_inscritos": 239,
   "n_presentes": 203,
-  "n_ausentes": 0,
+  "n_ausentes": 36,
   "stats": {
     "n": 203,
     "media": 42.9,
@@ -4349,14 +4350,19 @@ function getDiscData(edId) {
   });
   
   const result = {};
-  const allDiscs = new Set([...Object.keys(discDist), ...Object.keys(totalPorDisc)]);
-  allDiscs.forEach(disc => {
+  // Usa só totalPorDisc como fonte de verdade para disciplinas e quantidades
+  // discDist é array de pcts por questão — útil apenas se quisermos média alternativa
+  Object.keys(totalPorDisc).forEach(disc => {
+    const pctArr = Array.isArray(discDist[disc]) ? discDist[disc] : [];
+    const mediaAlt = pctArr.length ? Math.round(pctArr.reduce((a,b)=>a+b,0) / pctArr.length * 10) / 10 : 0;
     result[disc] = {
-      qtd: discDist[disc] || totalPorDisc[disc] || 0,
-      mediaAcerto: totalPorDisc[disc] ? Math.round(acertosPorDisc[disc] / totalPorDisc[disc] * 10) / 10 : 0
+      qtd: totalPorDisc[disc],
+      mediaAcerto: totalPorDisc[disc]
+        ? Math.round(acertosPorDisc[disc] / totalPorDisc[disc] * 10) / 10
+        : mediaAlt
     };
   });
-  
+
   return result;
 }
 
