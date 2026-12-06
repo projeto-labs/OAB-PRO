@@ -105,6 +105,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
 .tag-1 { background: #e8edfb; color: #2D5BE3; }
 .tag-2 { background: #fce8e8; color: #c0392b; }
 .tag-3 { background: #e8f7ef; color: #1a7a4a; }
+.tag-4 { background: #fdf4e3; color: #a05a00; }
 .stat-row { display: flex; justify-content: space-between; align-items: center; padding: 7px 0; border-bottom: 1px solid rgba(0,0,0,0.05); font-size: 13px; }
 .stat-row:last-child { border-bottom: none; }
 .stat-row .label { color: var(--text2); }
@@ -627,7 +628,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
             <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);"><span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;font-weight:600;background:#dbeafe;color:#1d4ed8;">Asa Norte</span></td>
             <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">176</td>
             <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">46</td>
-            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">28,1%</span></td>
+            <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">26,1%</span></td>
             <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;">46</td>
             <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;color:#15803d;font-weight:700;">32</td>
             <td style="padding:10px 12px;font-size:12px;border-bottom:1px solid rgba(0,0,0,.05);text-align:right;"><span style="color:#2563eb;font-weight:700;">18,2%</span></td>
@@ -771,6 +772,7 @@ const TEMA_MAP = {
   4: ["Impedimento e incompatibilidade / Deputado Federal e advocacia contra ente público", "Sociedade unipessoal de advocacia / Constituição e requisitos legais", "Processo disciplinar OAB / Garantias do representado e pena de censura", "Sigilo profissional e defesa / Acesso a autos e prisão cautelar", "Honorários advocatícios / Quota-litis e repartição com terceiros", "Privilégios e prerrogativas do advogado / Embarque em aeroporto e identidade profissional", "Investigação sigilosa / Acesso do advogado a autos e cliente preso", "Infração disciplinar / Assédio sexual e exclusão da OAB", "Escola da Exegese / Positivismo jurídico e interpretação do Código de Napoleão", "Kant / Imperativo categórico e autonomia da vontade", "Intervenção federal / Saúde pública e requisição de intervenção", "Consumidor vs. instituição financeira / Competência legislativa e direito do consumidor", "Lei estadual de Direito Financeiro / Competência legislativa concorrente", "Convocação de Ministro de Estado / CPI permanente e prerrogativas parlamentares", "Estado de necessidade coletivo / Intervenção em propriedade privada durante calamidade", "Decreto autônomo presidencial / Organização e funcionamento da administração", "Direito Humano à Igualdade / Standards internacionais e discriminação", "Direito da criança à educação inclusiva / Deficiência e sistema educacional", "Candidatura a governador / Captação ilícita de sufrágio e recursos de campanha", "Registro de candidatura / Desincompatibilização e cargo eletivo de Prefeito", "Contrato internacional / Lei aplicável e domicílio das partes", "Direito de imagem de artista / Filme no exterior e convenção de Roma", "Despesa total de pessoal / Limite da LRF e medidas de ajuste", "IPTU / Revogação de isenção e irretroatividade tributária", "Lançamento tributário / Decadência e prazo para constituição do crédito", "ISS / Responsabilidade do tomador de serviços como retenção na fonte", "ISS sobre serviços / Município competente e local da prestação", "Impugnação de lançamento / Prazo e suspensão da exigibilidade", "Calamidade pública / Prorrogação de prazo para pagamento de tributos federais", "Acumulação ilícita de cargos / Estabilidade e processo administrativo", "Concessão de serviços públicos / Obrigações do concessionário e rescisão", "Tombamento / Procedimento e restrições ao direito de propriedade", "Licença de obra / Estabilidade e revogação de atos administrativos", "Servidor celetista de empresa pública / Responsabilidade e sanção disciplinar", "Tragédias climáticas / Responsabilidade objetiva e dano ambiental", "Atividade empresarial e proteção ambiental / Licenciamento e área protegida", "Responsabilidade civil / Acidente de trânsito e dano a terceiros", "Responsabilidade civil do arquiteto / Contrato de prestação de serviço e vício", "LGPD / Coleta de dados pessoais por pessoa física e exceções", "Testamento / Legado de imóvel e fideicomisso", "Filiação / Filho nascido após a morte do pai e reconhecimento póstumo", "Direito real de laje / Constituição e obrigações do titular", "Poder familiar / Adolescente em vulnerabilidade e guarda pela tia", "Reconhecimento de paternidade / Adolescente sem registro e direitos", "CDC / Rotulagem de alimentos e publicidade enganosa", "CDC / Lançamento de produto e dever de informação sobre composição", "Sociedade limitada / Sócios e retirada com apuração de haveres", "Sociedade irregular / Falta de registro e responsabilidade dos sócios", "Empresário individual / Domicílio e local de registro", "Falência / Administradora e sócia de sociedade limitada em recuperação", "Responsabilidade civil / Ação coletiva em arena e dano a público", "Litisconsórcio / Ação de responsabilidade civil com litisconsortes", "Ação contra a União / Fornecimento de remédios e tutela de urgência", "Alienação parental / Ação de regulamentação de visitas e guarda compartilhada", "Ação de indenização de servidora aposentada / Prescrição e direito adquirido", "Consignação em pagamento / Ação de locatário contra locadora recusante", "Lesão corporal / Manifestação social e excludente de ilicitude", "Reincidência / Crime culposo anterior e nova condenação", "Extraterritorialidade / Crime praticado no exterior e princípio da personalidade", "Apropriação indébita / Administração de proventos de pensão e herança", "Homicídio / Estrangeiro e princípio da territorialidade", "Feminicídio / Marido e qualificadora por razão de sexo feminino", "Flagrante / Tentativa de fraude em banco público e abordagem", "Competência / Indígenas integrados e foro especial", "Tribunal do Júri / Quesitação e pena de 15 anos", "Furto qualificado / Rompimento de obstáculo e flagrante em residência", "Conexão processual / Furto e distribuição do processo", "Pena / Concurso de agentes em crime de tráfico e compartilhamento de pena", "Acidente de trabalho / Empregada doméstica e trajeto para o trabalho", "Contribuinte individual / Profissional liberal autônomo e recolhimento ao INSS", "Fraude trabalhista / Sócia que se afasta e contrato de trabalho disfarçado", "Salário / Adicional de insalubridade e base de cálculo", "PDV / Plano de demissão voluntária e quitação plena de direitos", "Auxílio por incapacidade temporária / Alta médica e retorno ao trabalho", "Gestante / Estabilidade provisória e demissão sem justa causa", "Reclamação trabalhista / Prescrição e cálculo de horas extras", "Honorários sucumbenciais / Reclamação trabalhista e condenação de beneficiário da justiça gratuita", "Execução trabalhista / Penhora e impenhorabilidade de bens", "Rescisão indireta / Falta grave do empregador e prazo prescricional", "Responsabilidade subsidiária / Sócia retirante e dívidas trabalhistas após a saída"]};
 
 const DATA_KEY = 'oab_pro_edicoes';
+const ED_COLORS = ['rgba(45,91,227,0.75)', 'rgba(192,57,43,0.75)', 'rgba(26,122,74,0.75)', 'rgba(232,146,42,0.8)', 'rgba(142,68,173,0.75)', 'rgba(22,160,133,0.75)'];
 
 const DADOS_INICIAIS = [
   {
@@ -2894,7 +2896,7 @@ const DADOS_INICIAIS = [
   "n_ausentes": 36,
   "stats": {
     "n": 203,
-    "media": 42.9,
+    "media": 53.6,
     "mediana": 53.8,
     "dp": 13.1,
     "maximo": 91.2,
@@ -2919,13 +2921,13 @@ const DADOS_INICIAIS = [
       "q": "Q01",
       "gab": "C",
       "pct": 54.2,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q02",
       "gab": "A",
       "pct": 45.8,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q03",
@@ -2937,7 +2939,7 @@ const DADOS_INICIAIS = [
       "q": "Q04",
       "gab": "A",
       "pct": 50.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q05",
@@ -2955,7 +2957,7 @@ const DADOS_INICIAIS = [
       "q": "Q07",
       "gab": "C",
       "pct": 52.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q08",
@@ -2979,7 +2981,7 @@ const DADOS_INICIAIS = [
       "q": "Q11",
       "gab": "C",
       "pct": 49.8,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q12",
@@ -2991,13 +2993,13 @@ const DADOS_INICIAIS = [
       "q": "Q13",
       "gab": "C",
       "pct": 57.6,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q14",
       "gab": "A",
       "pct": 48.8,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q15",
@@ -3009,13 +3011,13 @@ const DADOS_INICIAIS = [
       "q": "Q16",
       "gab": "C",
       "pct": 55.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q17",
       "gab": "D",
       "pct": 50.2,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q18",
@@ -3033,7 +3035,7 @@ const DADOS_INICIAIS = [
       "q": "Q20",
       "gab": "C",
       "pct": 52.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q21",
@@ -3045,13 +3047,13 @@ const DADOS_INICIAIS = [
       "q": "Q22",
       "gab": "C",
       "pct": 57.1,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q23",
       "gab": "D",
       "pct": 57.6,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q24",
@@ -3069,13 +3071,13 @@ const DADOS_INICIAIS = [
       "q": "Q26",
       "gab": "B",
       "pct": 40.4,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q27",
       "gab": "A",
       "pct": 54.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q28",
@@ -3141,13 +3143,13 @@ const DADOS_INICIAIS = [
       "q": "Q38",
       "gab": "A",
       "pct": 61.1,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q39",
       "gab": "B",
       "pct": 42.9,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q40",
@@ -3171,13 +3173,13 @@ const DADOS_INICIAIS = [
       "q": "Q43",
       "gab": "B",
       "pct": 50.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q44",
       "gab": "A",
       "pct": 55.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q45",
@@ -3189,7 +3191,7 @@ const DADOS_INICIAIS = [
       "q": "Q46",
       "gab": "A",
       "pct": 65.5,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q47",
@@ -3219,7 +3221,7 @@ const DADOS_INICIAIS = [
       "q": "Q51",
       "gab": "C",
       "pct": 57.1,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q52",
@@ -3231,7 +3233,7 @@ const DADOS_INICIAIS = [
       "q": "Q53",
       "gab": "C",
       "pct": 45.8,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q54",
@@ -3255,31 +3257,31 @@ const DADOS_INICIAIS = [
       "q": "Q57",
       "gab": "C",
       "pct": 68.0,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q58",
       "gab": "D",
       "pct": 69.5,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q59",
       "gab": "C",
       "pct": 69.0,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q60",
       "gab": "C",
       "pct": 54.2,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q61",
       "gab": "D",
       "pct": 59.1,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q62",
@@ -3291,25 +3293,25 @@ const DADOS_INICIAIS = [
       "q": "Q63",
       "gab": "D",
       "pct": 65.0,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q64",
       "gab": "D",
       "pct": 55.2,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q65",
       "gab": "A",
       "pct": 64.0,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q66",
       "gab": "B",
       "pct": 51.2,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q67",
@@ -3321,7 +3323,7 @@ const DADOS_INICIAIS = [
       "q": "Q68",
       "gab": "B",
       "pct": 67.0,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q69",
@@ -3345,13 +3347,13 @@ const DADOS_INICIAIS = [
       "q": "Q72",
       "gab": "B",
       "pct": 51.7,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q73",
       "gab": "A",
       "pct": 45.8,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q74",
@@ -3363,13 +3365,13 @@ const DADOS_INICIAIS = [
       "q": "Q75",
       "gab": "C",
       "pct": 49.8,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q76",
       "gab": "C",
       "pct": 54.2,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q77",
@@ -3381,7 +3383,7 @@ const DADOS_INICIAIS = [
       "q": "Q78",
       "gab": "B",
       "pct": 59.6,
-      "dif": "Médio"
+      "dif": "Média"
     },
     {
       "q": "Q79",
@@ -3393,7 +3395,7 @@ const DADOS_INICIAIS = [
       "q": "Q80",
       "gab": "A",
       "pct": 54.2,
-      "dif": "Médio"
+      "dif": "Média"
     }
   ],
   "notas": [
@@ -3615,7 +3617,7 @@ let qSortAsc = true;
 let charts = {};
 
 function loadData() {
-  const DATA_VERSION = 'v10-ed4';
+  const DATA_VERSION = 'v11-ed4-fix';
   const storedVersion = localStorage.getItem(DATA_KEY + '_version');
   const stored = localStorage.getItem(DATA_KEY);
 
@@ -3675,6 +3677,23 @@ function buildEdTabs() {
       el.appendChild(btn);
     });
   });
+  const disc = document.getElementById('ed-tabs-disc');
+  if (disc) {
+    disc.innerHTML = '';
+    edicoes.forEach(e => {
+      const key = String(e.id);
+      const btn = document.createElement('button');
+      btn.className = 'ed-tab' + (currentEdDisc === key ? ' active' : '');
+      btn.textContent = e.label;
+      btn.onclick = function() { selectEdDisc(key, this); };
+      disc.appendChild(btn);
+    });
+    const cmp = document.createElement('button');
+    cmp.className = 'ed-tab all-tab' + (currentEdDisc === 'all' ? ' active' : '');
+    cmp.textContent = 'Comparativo';
+    cmp.onclick = function() { selectEdDisc('all', this); };
+    disc.appendChild(cmp);
+  }
 }
 
 function selectEd(id, btn) {
@@ -3703,6 +3722,17 @@ function getActiveEdQ() {
 // --- MERGE STATS ---
 function mergeStats(eds) {
   if (eds.length === 1) return eds[0].stats;
+  if (eds.every(e => Array.isArray(e.notas) && e.notas.length)) {
+    const all = eds.flatMap(e => e.notas).slice().sort((a,b) => a-b);
+    const N = all.length;
+    const mean = all.reduce((s,v) => s+v, 0) / N;
+    const med = N % 2 ? all[(N-1)/2] : (all[N/2-1] + all[N/2]) / 2;
+    const sd = Math.sqrt(all.reduce((s,v) => s + (v-mean)**2, 0) / (N-1));
+    const a50 = all.filter(v => v >= 50).length, a70 = all.filter(v => v >= 70).length;
+    const r = v => Math.round(v*10)/10;
+    return { n: N, media: r(mean), mediana: r(med), dp: r(sd), maximo: all[N-1], minimo: all[0],
+             apr50: a50, apr70: a70, pct50: r(a50/N*100), pct70: r(a70/N*100) };
+  }
   const all = eds.flatMap(e => {
     const n = e.stats.n;
     const arr = [];
@@ -3827,7 +3857,7 @@ function renderPerQChart(eds) {
     const datasets = eds.map((e, i) => ({
       label: e.label,
       data: e.questoes.map(q => q.pct),
-      backgroundColor: i === 0 ? 'rgba(45,91,227,0.7)' : 'rgba(192,57,43,0.7)',
+      backgroundColor: ED_COLORS[i % ED_COLORS.length],
       borderRadius: 2
     }));
     const maxQ = Math.max(...eds.map(e => e.questoes.length));
@@ -3864,7 +3894,7 @@ function renderHighlights() {
   const container = document.getElementById('highlights-section');
   if (!container) return;
 
-  const tagColors = ['tag-1', 'tag-2', 'tag-3', 'tag-1'];
+  const tagColors = ['tag-1', 'tag-2', 'tag-3', 'tag-4'];
 
   const cards = edicoes.map((e, idx) => {
     // Agrupa questões por disciplina usando DISC_MAP da edição
@@ -4042,7 +4072,7 @@ function renderHardChart() {
 // --- RENDER COMPARATIVO ---
 function renderComparativo() {
   const grid = document.getElementById('compare-cards');
-  const colors = ['tag-1', 'tag-2', 'tag-3', 'tag-1'];
+  const colors = ['tag-1', 'tag-2', 'tag-3', 'tag-4'];
   grid.innerHTML = '';
   edicoes.forEach((e, idx) => {
     const s = e.stats;
@@ -4093,11 +4123,10 @@ function renderAprovacaoChart() {
 function renderDistCompChart() {
   const keys = ['0-20','20-30','30-40','40-50','50-60','60-70','70-80','80+'];
   const labels = ['0–20%','20–30%','30–40%','40–50%','50–60%','60–70%','70–80%','80%+'];
-  const edColors = ['rgba(45,91,227,0.7)', 'rgba(192,57,43,0.7)', 'rgba(26,122,74,0.7)', 'rgba(232,146,42,0.7)'];
   destroyChart('chartDistComp');
   charts['chartDistComp'] = new Chart(document.getElementById('chartDistComp'), {
     type: 'bar',
-    data: { labels, datasets: edicoes.map((e, i) => ({ label: e.label, data: keys.map(k => e.dist[k]||0), backgroundColor: edColors[i % edColors.length], borderRadius: 3 })) },
+    data: { labels, datasets: edicoes.map((e, i) => ({ label: e.label, data: keys.map(k => e.dist[k]||0), backgroundColor: ED_COLORS[i % ED_COLORS.length], borderRadius: 3 })) },
     options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'top', labels: { boxWidth: 12, font: { size: 12 } } } }, scales: { y: { beginAtZero: true, ticks: { stepSize: 5 } } } }
   });
 }
@@ -4495,12 +4524,11 @@ function renderDiscComparativo() {
   const discs = [...allDiscs].sort();
   const shortDiscs = discs.map(d => d.replace('Direito ', 'D. ').replace('Ética e Estatuto','Ética'));
   
-  const edColors = ['rgba(45,91,227,0.8)', 'rgba(192,57,43,0.8)', 'rgba(26,122,74,0.8)'];
   
   const datasets = edicoes.map((e, i) => {
     const data = getDiscData(String(e.id));
     const values = discs.map(d => data && data[d] ? data[d].mediaAcerto : 0);
-    return { label: e.label, data: values, backgroundColor: edColors[i % edColors.length], borderRadius: 3 };
+    return { label: e.label, data: values, backgroundColor: ED_COLORS[i % ED_COLORS.length], borderRadius: 3 };
   });
   
   const wrapH = Math.max(280, discs.length * 36 + 80);
@@ -4550,19 +4578,19 @@ function importarEdicaoJSON(input) {
       }
       const ed = json.ed_obj;
       const edId = ed.id;
-      const existente = dados.find(d => d.id === edId);
+      const existente = edicoes.find(d => d.id === edId);
       if (existente) {
-        dados = dados.filter(d => d.id !== edId);
+        edicoes = edicoes.filter(d => d.id !== edId);
         statusEl.textContent = '⚠️ Substituindo edição ' + edId + '...';
       }
-      dados.push(ed);
-      dados.sort((a,b) => a.id - b.id);
+      edicoes.push(ed);
+      edicoes.sort((a,b) => a.id - b.id);
       DISC_MAP[edId] = json.disc_map;
       DISC_DIST[edId] = json.disc_dist;
       TEMA_MAP[edId] = json.tema_list;
       saveData();
       buildEdTabs();
-      atualizarVisaoGeral();
+      refreshAll();
       renderNovaeEdicaoLista();
       statusEl.style.background = '#f0fdf4';
       statusEl.style.border = '1px solid #bbf7d0';
@@ -4582,11 +4610,11 @@ function importarEdicaoJSON(input) {
 function renderNovaeEdicaoLista() {
   const el = document.getElementById('nova-edicao-lista');
   if (!el) return;
-  if (!dados || !dados.length) {
+  if (!edicoes || !edicoes.length) {
     el.innerHTML = '<span style="font-size:11px;color:#9b9b8e;">Nenhuma edição carregada.</span>';
     return;
   }
-  el.innerHTML = dados.map(function(d) {
+  el.innerHTML = edicoes.map(function(d) {
     const isPadrao = d.id <= 4;
     return '<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:6px;background:#f8f7f4;border:1px solid rgba(0,0,0,.06);">'
       + '<div>'
@@ -4602,20 +4630,31 @@ function renderNovaeEdicaoLista() {
 
 function removerEdicao(edId) {
   if (!confirm('Remover a edição ' + edId + '?')) return;
-  dados = dados.filter(function(d) { return d.id !== edId; });
+  edicoes = edicoes.filter(function(d) { return d.id !== edId; });
   delete DISC_MAP[edId];
   delete DISC_DIST[edId];
   delete TEMA_MAP[edId];
   saveData();
   buildEdTabs();
-  atualizarVisaoGeral();
+  refreshAll();
   renderNovaeEdicaoLista();
 }
 
 function resetarDados() {
-  if (!confirm('Isso vai apagar todos os dados importados e voltar aos dados padrão. Continuar?')) return;
+  if (!confirm('Isso vai apagar todos os edicoes importados e voltar aos edicoes padrão. Continuar?')) return;
   localStorage.clear();
   location.reload();
+}
+function refreshAll() {
+  updateFooter();
+  if (!edicoes.find(e => String(e.id) === currentEd)) currentEd = 'all';
+  if (!edicoes.find(e => String(e.id) === currentEdQ)) currentEdQ = String(edicoes[0]?.id || '1');
+  if (currentEdDisc !== 'all' && !edicoes.find(e => String(e.id) === currentEdDisc)) currentEdDisc = String(edicoes[0]?.id || '1');
+  buildEdTabs();
+  if (currentPage === 'visao-geral') renderVisaoGeral();
+  if (currentPage === 'questoes') renderQuestoesPage();
+  if (currentPage === 'comparativo') renderComparativo();
+  if (currentPage === 'disciplinas') renderDisciplinasPage();
 }
 // ==================== FIM IMPORT JSON ====================
 
